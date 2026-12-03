@@ -512,6 +512,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akhilpalla/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1660-correct-a-binary-tree/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/akhilpalla/LeetCode/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1830-minimum-number-of-operations-to-make-string-sorted](https://github.com/akhilpalla/LeetCode/tree/main/1830-minimum-number-of-operations-to-make-string-sorted/) | Hard |
 | [1980-find-unique-binary-string](https://github.com/akhilpalla/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
@@ -891,6 +892,7 @@
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/akhilpalla/LeetCode/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1660-correct-a-binary-tree/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/akhilpalla/LeetCode/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1858-longest-word-with-all-prefixes](https://github.com/akhilpalla/LeetCode/tree/main/1858-longest-word-with-all-prefixes/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/akhilpalla/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/akhilpalla/LeetCode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -1020,6 +1022,7 @@
 | [1586-binary-search-tree-iterator-ii](https://github.com/akhilpalla/LeetCode/tree/main/1586-binary-search-tree-iterator-ii/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/akhilpalla/LeetCode/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1660-correct-a-binary-tree/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/akhilpalla/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/akhilpalla/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/akhilpalla/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
@@ -1049,6 +1052,7 @@
 | [1559-detect-cycles-in-2d-grid](https://github.com/akhilpalla/LeetCode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1660-correct-a-binary-tree/) | Medium |
 | [1730-shortest-path-to-get-food](https://github.com/akhilpalla/LeetCode/tree/main/1730-shortest-path-to-get-food/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/akhilpalla/LeetCode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/akhilpalla/LeetCode/tree/main/2858-minimum-edge-reversals-so-every-node-is-reachable/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/akhilpalla/LeetCode/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -1144,6 +1148,7 @@
 | [1586-binary-search-tree-iterator-ii](https://github.com/akhilpalla/LeetCode/tree/main/1586-binary-search-tree-iterator-ii/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/akhilpalla/LeetCode/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1660-correct-a-binary-tree/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/akhilpalla/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/akhilpalla/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Indexed Tree
@@ -1201,11 +1206,13 @@
 | ------- | ------- |
 | [1257-smallest-common-region](https://github.com/akhilpalla/LeetCode/tree/main/1257-smallest-common-region/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/akhilpalla/LeetCode/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 ## Lowest Common Ancestor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1257-smallest-common-region](https://github.com/akhilpalla/LeetCode/tree/main/1257-smallest-common-region/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/akhilpalla/LeetCode/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
