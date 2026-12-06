@@ -293,6 +293,7 @@
 | [0320-generalized-abbreviation](https://github.com/akhilpalla/LeetCode/tree/main/0320-generalized-abbreviation/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0443-string-compression](https://github.com/akhilpalla/LeetCode/tree/main/0443-string-compression/) | Medium |
+| [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0609-find-duplicate-file-in-system](https://github.com/akhilpalla/LeetCode/tree/main/0609-find-duplicate-file-in-system/) | Medium |
 | [0635-design-log-storage-system](https://github.com/akhilpalla/LeetCode/tree/main/0635-design-log-storage-system/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/akhilpalla/LeetCode/tree/main/0642-design-search-autocomplete-system/) | Hard |
@@ -877,6 +878,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/akhilpalla/LeetCode/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0582-kill-process](https://github.com/akhilpalla/LeetCode/tree/main/0582-kill-process/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/akhilpalla/LeetCode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
@@ -996,6 +998,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/akhilpalla/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/akhilpalla/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0726-number-of-atoms](https://github.com/akhilpalla/LeetCode/tree/main/0726-number-of-atoms/) | Hard |
 | [0856-score-of-parentheses](https://github.com/akhilpalla/LeetCode/tree/main/0856-score-of-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/akhilpalla/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -1016,6 +1019,7 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0582-kill-process](https://github.com/akhilpalla/LeetCode/tree/main/0582-kill-process/) | Medium |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
 | [1257-smallest-common-region](https://github.com/akhilpalla/LeetCode/tree/main/1257-smallest-common-region/) | Medium |
@@ -1147,6 +1151,7 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/akhilpalla/LeetCode/tree/main/1485-clone-binary-tree-with-random-pointer/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akhilpalla/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
