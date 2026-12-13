@@ -898,6 +898,7 @@
 | [0582-kill-process](https://github.com/akhilpalla/LeetCode/tree/main/0582-kill-process/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/akhilpalla/LeetCode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/akhilpalla/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akhilpalla/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1236-web-crawler](https://github.com/akhilpalla/LeetCode/tree/main/1236-web-crawler/) | Medium |
@@ -1040,6 +1041,7 @@
 | [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0582-kill-process](https://github.com/akhilpalla/LeetCode/tree/main/0582-kill-process/) | Medium |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1257-smallest-common-region](https://github.com/akhilpalla/LeetCode/tree/main/1257-smallest-common-region/) | Medium |
 | [1376-time-needed-to-inform-all-employees](https://github.com/akhilpalla/LeetCode/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/akhilpalla/LeetCode/tree/main/1485-clone-binary-tree-with-random-pointer/) | Medium |
@@ -1062,6 +1064,7 @@
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/akhilpalla/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0582-kill-process](https://github.com/akhilpalla/LeetCode/tree/main/0582-kill-process/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/akhilpalla/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/akhilpalla/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akhilpalla/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -1171,6 +1174,7 @@
 | ------- | ------- |
 | [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/akhilpalla/LeetCode/tree/main/1485-clone-binary-tree-with-random-pointer/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akhilpalla/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1586-binary-search-tree-iterator-ii](https://github.com/akhilpalla/LeetCode/tree/main/1586-binary-search-tree-iterator-ii/) | Medium |
