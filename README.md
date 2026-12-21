@@ -397,6 +397,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0776-split-bst](https://github.com/akhilpalla/LeetCode/tree/main/0776-split-bst/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/akhilpalla/LeetCode/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/akhilpalla/LeetCode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Simulation
@@ -1056,6 +1057,7 @@
 | [0582-kill-process](https://github.com/akhilpalla/LeetCode/tree/main/0582-kill-process/) | Medium |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
+| [0776-split-bst](https://github.com/akhilpalla/LeetCode/tree/main/0776-split-bst/) | Medium |
 | [1257-smallest-common-region](https://github.com/akhilpalla/LeetCode/tree/main/1257-smallest-common-region/) | Medium |
 | [1376-time-needed-to-inform-all-employees](https://github.com/akhilpalla/LeetCode/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/akhilpalla/LeetCode/tree/main/1485-clone-binary-tree-with-random-pointer/) | Medium |
@@ -1182,6 +1184,7 @@
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0776-split-bst](https://github.com/akhilpalla/LeetCode/tree/main/0776-split-bst/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akhilpalla/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1586-binary-search-tree-iterator-ii](https://github.com/akhilpalla/LeetCode/tree/main/1586-binary-search-tree-iterator-ii/) | Medium |
 ## Binary Tree
@@ -1190,6 +1193,7 @@
 | [0536-construct-binary-tree-from-string](https://github.com/akhilpalla/LeetCode/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0666-path-sum-iv](https://github.com/akhilpalla/LeetCode/tree/main/0666-path-sum-iv/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/akhilpalla/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
+| [0776-split-bst](https://github.com/akhilpalla/LeetCode/tree/main/0776-split-bst/) | Medium |
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/akhilpalla/LeetCode/tree/main/1485-clone-binary-tree-with-random-pointer/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akhilpalla/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1586-binary-search-tree-iterator-ii](https://github.com/akhilpalla/LeetCode/tree/main/1586-binary-search-tree-iterator-ii/) | Medium |
