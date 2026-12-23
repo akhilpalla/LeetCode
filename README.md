@@ -354,6 +354,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akhilpalla/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akhilpalla/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2296-design-a-text-editor](https://github.com/akhilpalla/LeetCode/tree/main/2296-design-a-text-editor/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/akhilpalla/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/akhilpalla/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
@@ -453,6 +454,7 @@
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/akhilpalla/LeetCode/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akhilpalla/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akhilpalla/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2361-minimum-costs-using-the-train-line](https://github.com/akhilpalla/LeetCode/tree/main/2361-minimum-costs-using-the-train-line/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/akhilpalla/LeetCode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/akhilpalla/LeetCode/tree/main/2573-find-the-string-with-lcp/) | Hard |
@@ -547,6 +549,7 @@
 | [1980-find-unique-binary-string](https://github.com/akhilpalla/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/akhilpalla/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/akhilpalla/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/akhilpalla/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/akhilpalla/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/akhilpalla/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
