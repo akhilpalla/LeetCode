@@ -570,6 +570,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/akhilpalla/LeetCode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/akhilpalla/LeetCode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/akhilpalla/LeetCode/tree/main/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
+| [3063-linked-list-frequency](https://github.com/akhilpalla/LeetCode/tree/main/3063-linked-list-frequency/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/akhilpalla/LeetCode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/akhilpalla/LeetCode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/akhilpalla/LeetCode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -1034,6 +1035,7 @@
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/akhilpalla/LeetCode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/akhilpalla/LeetCode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2296-design-a-text-editor](https://github.com/akhilpalla/LeetCode/tree/main/2296-design-a-text-editor/) | Hard |
+| [3063-linked-list-frequency](https://github.com/akhilpalla/LeetCode/tree/main/3063-linked-list-frequency/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1137,6 +1139,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/akhilpalla/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/akhilpalla/LeetCode/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/akhilpalla/LeetCode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3063-linked-list-frequency](https://github.com/akhilpalla/LeetCode/tree/main/3063-linked-list-frequency/) | Easy |
 | [3138-minimum-length-of-anagram-concatenation](https://github.com/akhilpalla/LeetCode/tree/main/3138-minimum-length-of-anagram-concatenation/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/akhilpalla/LeetCode/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/akhilpalla/LeetCode/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
